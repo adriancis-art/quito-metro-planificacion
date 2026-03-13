@@ -1,0 +1,14 @@
+{
+  "name": "quito-metro-planificacion",
+  "version": "1.0.0",
+  "description": "Sistema de Gestión de Órdenes de Trabajo - Metro de Quito",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "cd client && npm run dev",
+    "server": "cd server && node index.js",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

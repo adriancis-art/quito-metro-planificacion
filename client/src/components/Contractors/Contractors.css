@@ -1,0 +1,55 @@
+.contractor-section {
+  padding: 0;
+}
+
+.add-contractor-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.contractor-input {
+  flex: 1;
+  max-width: 400px;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.contractor-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contractor-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  transition: box-shadow 0.2s;
+}
+
+.contractor-item:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.contractor-info h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.contractor-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.btn-delete:hover {
+  background: #ffebee;
+}
